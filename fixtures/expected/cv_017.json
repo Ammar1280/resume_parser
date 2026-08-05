@@ -1,0 +1,41 @@
+{
+  "full_name": "Mateus Murphy",
+  "email": null,
+  "phone": "(896) 629-9722",
+  "location": "Denver, CO",
+  "summary": null,
+  "skills": [
+    "AWS"
+  ],
+  "work_experience": [
+    {
+      "company": "Kestrel Robotics",
+      "title": "Software Engineer",
+      "location": "Berlin, Germany",
+      "start_date": "2021-03",
+      "end_date": "2023-06",
+      "description": "Led cross-functional projects and improved reporting workflows."
+    },
+    {
+      "company": "Anchorline Financial",
+      "title": "Registered Nurse",
+      "location": "Lagos, Nigeria",
+      "start_date": "2018",
+      "end_date": "2020",
+      "description": "Led cross-functional projects and improved reporting workflows."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Northfield College",
+      "degree": "Ph.D.",
+      "field_of_study": "Psychology",
+      "start_date": null,
+      "end_date": "2009"
+    }
+  ],
+  "certifications": [],
+  "languages": [
+    "French"
+  ]
+}

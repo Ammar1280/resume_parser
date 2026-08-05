@@ -1,0 +1,54 @@
+{
+  "full_name": "Sofia Costa",
+  "email": "sofia.costa@gmail.com",
+  "phone": "(359) 910-4557",
+  "location": "Lagos, Nigeria",
+  "summary": null,
+  "skills": [
+    "Salesforce",
+    "Excel",
+    "React",
+    "Docker",
+    "Project Management",
+    "Tableau"
+  ],
+  "work_experience": [
+    {
+      "company": "Loom & Co.",
+      "title": "Data Analyst",
+      "location": "Chicago, IL",
+      "start_date": "2017",
+      "end_date": "2018",
+      "description": "Led cross-functional projects and improved reporting workflows."
+    },
+    {
+      "company": "Basalt Energy",
+      "title": "Financial Analyst",
+      "location": "Austin, TX",
+      "start_date": "2014",
+      "end_date": "2016",
+      "description": "Managed a team of 4 and reduced turnaround time by 20%."
+    },
+    {
+      "company": "Copperfield Consulting",
+      "title": "Data Analyst",
+      "location": "Austin, TX",
+      "start_date": "2011",
+      "end_date": "2013",
+      "description": "Led cross-functional projects and improved reporting workflows."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Coastal University",
+      "degree": "M.A.",
+      "field_of_study": "Economics",
+      "start_date": null,
+      "end_date": "2007"
+    }
+  ],
+  "certifications": [
+    "CPA"
+  ],
+  "languages": []
+}

@@ -1,0 +1,52 @@
+{
+  "full_name": "Diego Rossi",
+  "email": "diego_rossi@yahoo.com",
+  "phone": null,
+  "location": "Lagos, Nigeria",
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [
+    "Bookkeeping",
+    "Public Speaking"
+  ],
+  "work_experience": [
+    {
+      "company": "Kestrel Robotics",
+      "title": "Research Assistant",
+      "location": null,
+      "start_date": "2020",
+      "end_date": "2022",
+      "description": "Built internal tools to streamline day-to-day operations."
+    },
+    {
+      "company": "Nimbus Systems",
+      "title": "Project Manager",
+      "location": "Remote",
+      "start_date": "2019-02",
+      "end_date": "2021-04",
+      "description": null
+    },
+    {
+      "company": "Cinderpath Media",
+      "title": "Data Analyst",
+      "location": "Remote",
+      "start_date": "2017-07",
+      "end_date": "2018-04",
+      "description": "Managed a team of 4 and reduced turnaround time by 20%."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Coastal University",
+      "degree": "M.S.",
+      "field_of_study": "Marketing",
+      "start_date": null,
+      "end_date": "2014"
+    }
+  ],
+  "certifications": [],
+  "languages": [
+    "Portuguese",
+    "Arabic",
+    "Spanish"
+  ]
+}

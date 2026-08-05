@@ -1,0 +1,39 @@
+{
+  "full_name": "Priya Adeyemi",
+  "email": "priya_adeyemi@gmail.com",
+  "phone": "(369) 205-1962",
+  "location": null,
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [
+    "Excel",
+    "Adobe Photoshop",
+    "AutoCAD",
+    "Tableau",
+    "React"
+  ],
+  "work_experience": [
+    {
+      "company": "Vertex Retail Group",
+      "title": "Project Manager",
+      "location": "Remote",
+      "start_date": "2019-07",
+      "end_date": "2021-05",
+      "description": "Built internal tools to streamline day-to-day operations."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Ashgrove Polytechnic",
+      "degree": "Ph.D.",
+      "field_of_study": "Computer Science",
+      "start_date": null,
+      "end_date": "2013"
+    }
+  ],
+  "certifications": [
+    "PMP"
+  ],
+  "languages": [
+    "French"
+  ]
+}

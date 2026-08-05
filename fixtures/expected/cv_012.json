@@ -1,0 +1,31 @@
+{
+  "full_name": "Priya Farah",
+  "email": "priya_farah@protonmail.com",
+  "phone": "(553) 455-8172",
+  "location": null,
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [
+    "Docker",
+    "Java",
+    "Bookkeeping",
+    "Project Management"
+  ],
+  "work_experience": [
+    {
+      "company": "Kestrel Robotics",
+      "title": "UX Designer",
+      "location": "Austin, TX",
+      "start_date": "2021-04",
+      "end_date": "2023-02",
+      "description": "Built internal tools to streamline day-to-day operations."
+    }
+  ],
+  "education": [],
+  "certifications": [
+    "RN License",
+    "CPA"
+  ],
+  "languages": [
+    "Yoruba"
+  ]
+}

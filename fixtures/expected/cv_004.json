@@ -1,0 +1,48 @@
+{
+  "full_name": "Tomas Chen",
+  "email": null,
+  "phone": null,
+  "location": null,
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [
+    "Salesforce",
+    "Python",
+    "Public Speaking",
+    "Java",
+    "Bookkeeping"
+  ],
+  "work_experience": [
+    {
+      "company": "Vertex Retail Group",
+      "title": "Registered Nurse",
+      "location": "Portland, OR",
+      "start_date": "2019",
+      "end_date": "2021",
+      "description": "Managed a team of 4 and reduced turnaround time by 20%."
+    },
+    {
+      "company": "Meridian Public Schools",
+      "title": "Registered Nurse",
+      "location": null,
+      "start_date": "2018-01",
+      "end_date": "2019-02",
+      "description": "Led cross-functional projects and improved reporting workflows."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Bellmont University",
+      "degree": "M.S.",
+      "field_of_study": "Psychology",
+      "start_date": null,
+      "end_date": "2015"
+    }
+  ],
+  "certifications": [
+    "RN License"
+  ],
+  "languages": [
+    "Mandarin",
+    "Spanish"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "full_name": "Femi Rao",
+  "email": "femi_rao@gmail.com",
+  "phone": "(467) 346-3563",
+  "location": "Chicago, IL",
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [],
+  "work_experience": [
+    {
+      "company": "Blue Harbor Logistics",
+      "title": "Financial Analyst",
+      "location": null,
+      "start_date": "2019-06",
+      "end_date": "Present",
+      "description": "Built internal tools to streamline day-to-day operations."
+    },
+    {
+      "company": "Vertex Retail Group",
+      "title": "UX Designer",
+      "location": null,
+      "start_date": "2018-07",
+      "end_date": "2020-04",
+      "description": null
+    }
+  ],
+  "education": [
+    {
+      "institution": "Bellmont University",
+      "degree": "B.A.",
+      "field_of_study": "Business Administration",
+      "start_date": null,
+      "end_date": "2023"
+    }
+  ],
+  "certifications": [
+    "PMP"
+  ],
+  "languages": [
+    "Spanish"
+  ]
+}

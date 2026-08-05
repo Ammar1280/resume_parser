@@ -1,0 +1,63 @@
+{
+  "full_name": "Arjun Farah",
+  "email": "arjun_farah@yahoo.com",
+  "phone": "(300) 589-6441",
+  "location": "Lagos, Nigeria",
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [
+    "Conflict Resolution",
+    "Spanish",
+    "SQL",
+    "Java",
+    "Tableau"
+  ],
+  "work_experience": [
+    {
+      "company": "Blue Harbor Logistics",
+      "title": "UX Designer",
+      "location": null,
+      "start_date": "2019-06",
+      "end_date": "2020-10",
+      "description": null
+    },
+    {
+      "company": "Blue Harbor Logistics",
+      "title": "Customer Support Lead",
+      "location": null,
+      "start_date": "2018-08",
+      "end_date": "2019-03",
+      "description": null
+    },
+    {
+      "company": "Nimbus Systems",
+      "title": "UX Designer",
+      "location": "Lagos, Nigeria",
+      "start_date": "2017-09",
+      "end_date": "2019-08",
+      "description": "Led cross-functional projects and improved reporting workflows."
+    }
+  ],
+  "education": [
+    {
+      "institution": "State University",
+      "degree": "M.A.",
+      "field_of_study": "Data Science",
+      "start_date": null,
+      "end_date": "2018"
+    },
+    {
+      "institution": "Bellmont University",
+      "degree": "B.S.",
+      "field_of_study": "Economics",
+      "start_date": null,
+      "end_date": "2017"
+    }
+  ],
+  "certifications": [
+    "CPA"
+  ],
+  "languages": [
+    "Yoruba",
+    "French"
+  ]
+}

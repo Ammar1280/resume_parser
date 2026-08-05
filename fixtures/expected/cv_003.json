@@ -1,0 +1,39 @@
+{
+  "full_name": "Mateus Larsen",
+  "email": "mateus.larsen@gmail.com",
+  "phone": "(685) 238-3815",
+  "location": null,
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [],
+  "work_experience": [
+    {
+      "company": "Meridian Public Schools",
+      "title": "Marketing Coordinator",
+      "location": "Portland, OR",
+      "start_date": "2018-09",
+      "end_date": "2020-07",
+      "description": null
+    },
+    {
+      "company": "Nimbus Systems",
+      "title": "Software Engineer",
+      "location": null,
+      "start_date": "2015",
+      "end_date": "2016",
+      "description": "Built internal tools to streamline day-to-day operations."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Bellmont University",
+      "degree": "B.A.",
+      "field_of_study": "Nursing",
+      "start_date": null,
+      "end_date": "2019"
+    }
+  ],
+  "certifications": [
+    "PMP"
+  ],
+  "languages": []
+}

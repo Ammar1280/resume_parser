@@ -1,0 +1,41 @@
+{
+  "full_name": "Liam Kim",
+  "email": "liam.kim@gmail.com",
+  "phone": "(357) 541-2183",
+  "location": "Lagos, Nigeria",
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [
+    "SQL",
+    "Adobe Photoshop",
+    "Public Speaking",
+    "Bookkeeping",
+    "Spanish"
+  ],
+  "work_experience": [
+    {
+      "company": "Basalt Energy",
+      "title": "Marketing Coordinator",
+      "location": "Austin, TX",
+      "start_date": "2018",
+      "end_date": "2019",
+      "description": "Led cross-functional projects and improved reporting workflows."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Ashgrove Polytechnic",
+      "degree": "B.S.",
+      "field_of_study": "Computer Science",
+      "start_date": null,
+      "end_date": "2015"
+    }
+  ],
+  "certifications": [
+    "RN License",
+    "PMP"
+  ],
+  "languages": [
+    "English",
+    "Portuguese"
+  ]
+}

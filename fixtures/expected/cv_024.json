@@ -1,0 +1,50 @@
+{
+  "full_name": "Liam Adeyemi",
+  "email": "liam_adeyemi@protonmail.com",
+  "phone": "(586) 893-8707",
+  "location": "Denver, CO",
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [
+    "SQL"
+  ],
+  "work_experience": [
+    {
+      "company": "Vertex Retail Group",
+      "title": "Research Assistant",
+      "location": null,
+      "start_date": "2016-07",
+      "end_date": "Present",
+      "description": "Led cross-functional projects and improved reporting workflows."
+    },
+    {
+      "company": "Fjord Health Technologies",
+      "title": "Sales Associate",
+      "location": "Chicago, IL",
+      "start_date": "2014",
+      "end_date": "2016",
+      "description": null
+    },
+    {
+      "company": "Kestrel Robotics",
+      "title": "Marketing Coordinator",
+      "location": "Austin, TX",
+      "start_date": "2011-01",
+      "end_date": "2012-10",
+      "description": "Led cross-functional projects and improved reporting workflows."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Bellmont University",
+      "degree": "B.A.",
+      "field_of_study": "Marketing",
+      "start_date": null,
+      "end_date": "2020"
+    }
+  ],
+  "certifications": [
+    "CPA",
+    "RN License"
+  ],
+  "languages": []
+}

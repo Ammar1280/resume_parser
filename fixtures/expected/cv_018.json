@@ -1,0 +1,39 @@
+{
+  "full_name": "Femi Haddad",
+  "email": "femi_haddad@yahoo.com",
+  "phone": "(575) 357-3730",
+  "location": "Portland, OR",
+  "summary": null,
+  "skills": [
+    "Java",
+    "Public Speaking",
+    "Docker",
+    "AWS"
+  ],
+  "work_experience": [
+    {
+      "company": "Basalt Energy",
+      "title": "Customer Support Lead",
+      "location": null,
+      "start_date": "2017-01",
+      "end_date": "2019-08",
+      "description": "Built internal tools to streamline day-to-day operations."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Northfield College",
+      "degree": "Ph.D.",
+      "field_of_study": "Nursing",
+      "start_date": null,
+      "end_date": "2012"
+    }
+  ],
+  "certifications": [
+    "RN License"
+  ],
+  "languages": [
+    "French",
+    "Spanish"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "full_name": "Nina Farah",
+  "email": "nina_farah@yahoo.com",
+  "phone": "(505) 537-2938",
+  "location": null,
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [
+    "Public Speaking",
+    "AutoCAD",
+    "Project Management",
+    "Spanish",
+    "AWS"
+  ],
+  "work_experience": [
+    {
+      "company": "Anchorline Financial",
+      "title": "UX Designer",
+      "location": "Lagos, Nigeria",
+      "start_date": "2022-01",
+      "end_date": "Present",
+      "description": "Managed a team of 4 and reduced turnaround time by 20%."
+    },
+    {
+      "company": "Meridian Public Schools",
+      "title": "Project Manager",
+      "location": null,
+      "start_date": "2020",
+      "end_date": "2021",
+      "description": "Built internal tools to streamline day-to-day operations."
+    }
+  ],
+  "education": [],
+  "certifications": [],
+  "languages": [
+    "Mandarin"
+  ]
+}

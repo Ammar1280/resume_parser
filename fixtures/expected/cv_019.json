@@ -1,0 +1,36 @@
+{
+  "full_name": "Priya Chen",
+  "email": "priya_chen@outlook.com",
+  "phone": "(270) 248-6689",
+  "location": null,
+  "summary": null,
+  "skills": [
+    "Docker",
+    "React",
+    "Java",
+    "AutoCAD"
+  ],
+  "work_experience": [
+    {
+      "company": "Cinderpath Media",
+      "title": "Data Analyst",
+      "location": null,
+      "start_date": "2019-02",
+      "end_date": "2020-07",
+      "description": "Managed a team of 4 and reduced turnaround time by 20%."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Riverside Institute of Technology",
+      "degree": "M.S.",
+      "field_of_study": "Nursing",
+      "start_date": null,
+      "end_date": "2014"
+    }
+  ],
+  "certifications": [],
+  "languages": [
+    "French"
+  ]
+}

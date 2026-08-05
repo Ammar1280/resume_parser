@@ -1,0 +1,40 @@
+{
+  "full_name": "Yuki Mensah",
+  "email": null,
+  "phone": null,
+  "location": null,
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [
+    "Java",
+    "Project Management",
+    "Salesforce",
+    "Excel",
+    "Tableau",
+    "Public Speaking"
+  ],
+  "work_experience": [
+    {
+      "company": "Meridian Public Schools",
+      "title": "Project Manager",
+      "location": "Chicago, IL",
+      "start_date": "2017",
+      "end_date": "Present",
+      "description": null
+    }
+  ],
+  "education": [
+    {
+      "institution": "State University",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "start_date": null,
+      "end_date": "2018"
+    }
+  ],
+  "certifications": [
+    "AWS Certified Solutions Architect"
+  ],
+  "languages": [
+    "Spanish"
+  ]
+}

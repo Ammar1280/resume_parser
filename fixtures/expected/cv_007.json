@@ -1,0 +1,34 @@
+{
+  "full_name": "Liam Rao",
+  "email": "liamrao@gmail.com",
+  "phone": "(473) 997-2645",
+  "location": null,
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [
+    "Excel",
+    "Bookkeeping"
+  ],
+  "work_experience": [
+    {
+      "company": "Anchorline Financial",
+      "title": "UX Designer",
+      "location": null,
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "description": "Led cross-functional projects and improved reporting workflows."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Northfield College",
+      "degree": "B.S.",
+      "field_of_study": "Psychology",
+      "start_date": null,
+      "end_date": "2004"
+    }
+  ],
+  "certifications": [
+    "AWS Certified Solutions Architect"
+  ],
+  "languages": []
+}

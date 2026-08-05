@@ -1,0 +1,49 @@
+{
+  "full_name": "Hassan Sharma",
+  "email": null,
+  "phone": "(969) 852-8690",
+  "location": null,
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [
+    "Spanish",
+    "Project Management",
+    "Adobe Photoshop",
+    "AWS",
+    "Conflict Resolution"
+  ],
+  "work_experience": [
+    {
+      "company": "Anchorline Financial",
+      "title": "Financial Analyst",
+      "location": "Remote",
+      "start_date": "2019-11",
+      "end_date": "2020-01",
+      "description": "Managed a team of 4 and reduced turnaround time by 20%."
+    },
+    {
+      "company": "Blue Harbor Logistics",
+      "title": "Operations Manager",
+      "location": "Remote",
+      "start_date": "2016-03",
+      "end_date": "2017-12",
+      "description": "Built internal tools to streamline day-to-day operations."
+    },
+    {
+      "company": "Meridian Public Schools",
+      "title": "UX Designer",
+      "location": null,
+      "start_date": "2013-11",
+      "end_date": "2014-12",
+      "description": "Managed a team of 4 and reduced turnaround time by 20%."
+    }
+  ],
+  "education": [],
+  "certifications": [
+    "CPA",
+    "RN License"
+  ],
+  "languages": [
+    "Spanish",
+    "English"
+  ]
+}

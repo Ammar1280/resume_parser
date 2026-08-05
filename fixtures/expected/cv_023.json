@@ -1,0 +1,50 @@
+{
+  "full_name": "Amara Wallace",
+  "email": "amarawallace@yahoo.com",
+  "phone": "(820) 488-1535",
+  "location": "Chicago, IL",
+  "summary": null,
+  "skills": [],
+  "work_experience": [
+    {
+      "company": "Orchard Analytics",
+      "title": "Sales Associate",
+      "location": null,
+      "start_date": "2020-02",
+      "end_date": "2021-12",
+      "description": "Managed a team of 4 and reduced turnaround time by 20%."
+    },
+    {
+      "company": "Fjord Health Technologies",
+      "title": "Software Engineer",
+      "location": null,
+      "start_date": "2019",
+      "end_date": "2020",
+      "description": "Managed a team of 4 and reduced turnaround time by 20%."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Bellmont University",
+      "degree": "B.S.",
+      "field_of_study": "Data Science",
+      "start_date": null,
+      "end_date": "2004"
+    },
+    {
+      "institution": "Bellmont University",
+      "degree": "Ph.D.",
+      "field_of_study": "Nursing",
+      "start_date": null,
+      "end_date": "2014"
+    }
+  ],
+  "certifications": [
+    "Six Sigma Green Belt",
+    "PMP"
+  ],
+  "languages": [
+    "English",
+    "Spanish"
+  ]
+}

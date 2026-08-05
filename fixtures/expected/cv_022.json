@@ -1,0 +1,21 @@
+{
+  "full_name": "Yuki Murphy",
+  "email": "yuki_murphy@outlook.com",
+  "phone": "(432) 412-6250",
+  "location": null,
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [],
+  "work_experience": [
+    {
+      "company": "Fjord Health Technologies",
+      "title": "Mechanical Engineer",
+      "location": "Portland, OR",
+      "start_date": "2021-07",
+      "end_date": "Present",
+      "description": "Built internal tools to streamline day-to-day operations."
+    }
+  ],
+  "education": [],
+  "certifications": [],
+  "languages": []
+}

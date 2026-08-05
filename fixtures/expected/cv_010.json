@@ -1,0 +1,34 @@
+{
+  "full_name": "Fatima Berg",
+  "email": "fatima.berg@gmail.com",
+  "phone": null,
+  "location": null,
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [
+    "Excel"
+  ],
+  "work_experience": [
+    {
+      "company": "Basalt Energy",
+      "title": "Operations Manager",
+      "location": null,
+      "start_date": "2016-02",
+      "end_date": "Present",
+      "description": "Led cross-functional projects and improved reporting workflows."
+    },
+    {
+      "company": "Blue Harbor Logistics",
+      "title": "Mechanical Engineer",
+      "location": null,
+      "start_date": "2013-04",
+      "end_date": "2015-05",
+      "description": null
+    }
+  ],
+  "education": [],
+  "certifications": [],
+  "languages": [
+    "Yoruba",
+    "Mandarin"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "full_name": "Hassan Larsen",
+  "email": "hassanlarsen@gmail.com",
+  "phone": "(944) 526-2426",
+  "location": null,
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [
+    "Tableau",
+    "Bookkeeping",
+    "Python",
+    "Salesforce",
+    "Project Management"
+  ],
+  "work_experience": [
+    {
+      "company": "Meridian Public Schools",
+      "title": "Software Engineer",
+      "location": null,
+      "start_date": "2021-04",
+      "end_date": "Present",
+      "description": "Led cross-functional projects and improved reporting workflows."
+    },
+    {
+      "company": "Orchard Analytics",
+      "title": "Financial Analyst",
+      "location": "Chicago, IL",
+      "start_date": "2018-04",
+      "end_date": "2020-11",
+      "description": null
+    },
+    {
+      "company": "Meridian Public Schools",
+      "title": "Sales Associate",
+      "location": null,
+      "start_date": "2017-04",
+      "end_date": "2018-07",
+      "description": null
+    }
+  ],
+  "education": [
+    {
+      "institution": "Coastal University",
+      "degree": "M.A.",
+      "field_of_study": "Marketing",
+      "start_date": null,
+      "end_date": "2012"
+    }
+  ],
+  "certifications": [
+    "CPA",
+    "Six Sigma Green Belt"
+  ],
+  "languages": []
+}

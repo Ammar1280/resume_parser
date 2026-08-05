@@ -1,0 +1,27 @@
+{
+  "full_name": "Noah Larsen",
+  "email": "noahlarsen@outlook.com",
+  "phone": null,
+  "location": null,
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [
+    "Java"
+  ],
+  "work_experience": [
+    {
+      "company": "Copperfield Consulting",
+      "title": "Data Analyst",
+      "location": "Berlin, Germany",
+      "start_date": "2019",
+      "end_date": "2020",
+      "description": "Led cross-functional projects and improved reporting workflows."
+    }
+  ],
+  "education": [],
+  "certifications": [],
+  "languages": [
+    "Arabic",
+    "Spanish",
+    "Portuguese"
+  ]
+}

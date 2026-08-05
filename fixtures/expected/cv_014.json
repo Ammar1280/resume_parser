@@ -1,0 +1,47 @@
+{
+  "full_name": "Zara Rao",
+  "email": "zara.rao@gmail.com",
+  "phone": "(999) 401-6865",
+  "location": "Portland, OR",
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [
+    "Tableau",
+    "Bookkeeping"
+  ],
+  "work_experience": [
+    {
+      "company": "Loom & Co.",
+      "title": "Operations Manager",
+      "location": "Portland, OR",
+      "start_date": "2018",
+      "end_date": "Present",
+      "description": null
+    },
+    {
+      "company": "Blue Harbor Logistics",
+      "title": "Operations Manager",
+      "location": "Lagos, Nigeria",
+      "start_date": "2016-05",
+      "end_date": "2018-09",
+      "description": null
+    },
+    {
+      "company": "Basalt Energy",
+      "title": "Data Analyst",
+      "location": "Austin, TX",
+      "start_date": "2013-05",
+      "end_date": "2015-07",
+      "description": "Led cross-functional projects and improved reporting workflows."
+    }
+  ],
+  "education": [],
+  "certifications": [
+    "PMP",
+    "RN License"
+  ],
+  "languages": [
+    "Portuguese",
+    "Arabic",
+    "French"
+  ]
+}

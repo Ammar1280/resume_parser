@@ -1,0 +1,49 @@
+{
+  "full_name": "Kwame Larsen",
+  "email": "kwame.larsen@gmail.com",
+  "phone": "(421) 269-2793",
+  "location": "Denver, CO",
+  "summary": "Results-driven professional with a track record of delivering measurable impact.",
+  "skills": [],
+  "work_experience": [
+    {
+      "company": "Loom & Co.",
+      "title": "Registered Nurse",
+      "location": "Remote",
+      "start_date": "2016-07",
+      "end_date": "Present",
+      "description": "Managed a team of 4 and reduced turnaround time by 20%."
+    },
+    {
+      "company": "Blue Harbor Logistics",
+      "title": "Project Manager",
+      "location": "Austin, TX",
+      "start_date": "2014-09",
+      "end_date": "2015-01",
+      "description": "Led cross-functional projects and improved reporting workflows."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Bellmont University",
+      "degree": "B.S.",
+      "field_of_study": "Business Administration",
+      "start_date": null,
+      "end_date": "2011"
+    },
+    {
+      "institution": "State University",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "start_date": null,
+      "end_date": "2006"
+    }
+  ],
+  "certifications": [
+    "Six Sigma Green Belt",
+    "AWS Certified Solutions Architect"
+  ],
+  "languages": [
+    "Spanish"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "full_name": "Kwame Petrova",
+  "email": "kwamepetrova@yahoo.com",
+  "phone": "(661) 675-9234",
+  "location": null,
+  "summary": null,
+  "skills": [
+    "Salesforce",
+    "Java",
+    "Excel",
+    "AWS",
+    "Conflict Resolution",
+    "Bookkeeping"
+  ],
+  "work_experience": [
+    {
+      "company": "Cinderpath Media",
+      "title": "Software Engineer",
+      "location": "Portland, OR",
+      "start_date": "2015-09",
+      "end_date": "2017-12",
+      "description": "Managed a team of 4 and reduced turnaround time by 20%."
+    },
+    {
+      "company": "Cinderpath Media",
+      "title": "Software Engineer",
+      "location": null,
+      "start_date": "2013-02",
+      "end_date": "2014-02",
+      "description": "Built internal tools to streamline day-to-day operations."
+    },
+    {
+      "company": "Blue Harbor Logistics",
+      "title": "Software Engineer",
+      "location": "Portland, OR",
+      "start_date": "2011",
+      "end_date": "2012",
+      "description": "Managed a team of 4 and reduced turnaround time by 20%."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Bellmont University",
+      "degree": "B.A.",
+      "field_of_study": "Nursing",
+      "start_date": null,
+      "end_date": "2018"
+    }
+  ],
+  "certifications": [
+    "AWS Certified Solutions Architect"
+  ],
+  "languages": [
+    "English",
+    "Yoruba",
+    "Mandarin"
+  ]
+}
